@@ -12,32 +12,33 @@ let readme =
     - Use SDWebImage to provide GIF support to the Braze UI components
   """
 
-@MainActor
-let actions: [(String, String, @MainActor (ReadmeViewController) -> Void)] = [
-  (
-    "Present local slideup in-app message",
-    "",
-    localSlideup
-  ),
-  (
-    "Present local modal in-app message",
-    "",
-    localModal
-  ),
-]
+#if os(tvOS)
+  @MainActor
+  let actions: [(String, String, @MainActor (ReadmeViewController) -> Void)] = [
+    ("Present local modal in-app message", "", localModal)
+  ]
+#else
+  @MainActor
+  let actions: [(String, String, @MainActor (ReadmeViewController) -> Void)] = [
+    ("Present local slideup in-app message", "", localSlideup),
+    ("Present local modal in-app message", "", localModal),
+  ]
+#endif
 
 // MARK: - Internal
 
-@MainActor
-func localSlideup(_ viewController: ReadmeViewController) {
-  let slideup: Braze.InAppMessage = .slideup(
-    .init(
-      graphic: .icon(""),
-      message: "Local slideup in-app message"
+#if !os(tvOS)
+  @MainActor
+  func localSlideup(_ viewController: ReadmeViewController) {
+    let slideup: Braze.InAppMessage = .slideup(
+      .init(
+        graphic: .icon(""),
+        message: "Local slideup in-app message"
+      )
     )
-  )
-  AppDelegate.braze?.inAppMessagePresenter?.present(message: slideup)
-}
+    AppDelegate.braze?.inAppMessagePresenter?.present(message: slideup)
+  }
+#endif
 
 @MainActor
 func localModal(_ viewController: ReadmeViewController) {

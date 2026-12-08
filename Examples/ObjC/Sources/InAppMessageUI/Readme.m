@@ -6,6 +6,7 @@
 
 #pragma mark - Internal
 
+#if !TARGET_OS_TV
 void localSlideup(ReadmeViewController *viewController) {
   BRZInAppMessageRaw *slideup = [[BRZInAppMessageRaw alloc] init];
   slideup.type = BRZInAppMessageRawTypeSlideup;
@@ -13,6 +14,7 @@ void localSlideup(ReadmeViewController *viewController) {
   slideup.message = @"Local slideup in-app message";
   [AppDelegate.braze.inAppMessagePresenter presentMessage:slideup];
 }
+#endif
 
 void localModal(ReadmeViewController *viewController) {
   BRZInAppMessageRaw *modal = [[BRZInAppMessageRaw alloc] init];
@@ -34,15 +36,22 @@ NSString *const readme =
     @"- BRZGIFViewProvider+SDWebImage.{h,m}\n"
     @"  - Use SDWebImage to provide GIF support to the Braze UI components";
 
+#if TARGET_OS_TV
+NSInteger const actionsCount = 1;
+#else
 NSInteger const actionsCount = 2;
+#endif
 
 ReadmeAction const actions[] = {
+#if !TARGET_OS_TV
     {@"Present local slideup in-app message", @"",
      ^(ReadmeViewController *_Nonnull viewController){
          localSlideup(viewController);
 }
 }
-, {@"Present local modal in-app message", @"",
+,
+#endif
+    {@"Present local modal in-app message", @"",
    ^(ReadmeViewController *_Nonnull viewController){
        localModal(viewController);
 }

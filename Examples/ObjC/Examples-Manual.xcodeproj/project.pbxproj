@@ -30,7 +30,6 @@
 		17F8CA39D97812C42042F840 /* ReadmeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C7CD7AB410DAB0417F872BA8 /* ReadmeViewController.m */; };
 		185B83203DD6004C871041F7 /* ReadmeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C7CD7AB410DAB0417F872BA8 /* ReadmeViewController.m */; };
 		1864FF78F579CB16C0777254 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 5E8834D4F8D886C94151F1BA /* AppDelegate.m */; };
-		19D763FBDBE6F22159EB11A8 /* SDWebImage.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = CE6FAA10D6D23B01068CC18C /* SDWebImage.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		19E1C7836072B17A58DAA6DB /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = EF948DEAE9C27D25EC6010DB /* AppDelegate.m */; };
 		1A5778F6FB15196CF4A3EF10 /* ReadmeTextField.m in Sources */ = {isa = PBXBuildFile; fileRef = 415BE315C32FB37669D28D41 /* ReadmeTextField.m */; };
 		1D63490E9437A2FB850DDD9E /* BrazeKit.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = EE1AFA11EB03A5B1BEA614A2 /* BrazeKit.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
@@ -43,7 +42,6 @@
 		28ABE29031CF97DB30D54DA1 /* Readme.m in Sources */ = {isa = PBXBuildFile; fileRef = CA17AE59275C5704E7F92785 /* Readme.m */; };
 		2BB727278BEB2625EB3FA96E /* Credentials.m in Sources */ = {isa = PBXBuildFile; fileRef = 300EE8F0E93BE17A2E191D94 /* Credentials.m */; };
 		2C1486100C4867A665D74098 /* ReadmeActionSection.m in Sources */ = {isa = PBXBuildFile; fileRef = 7031E83CAC48BA8CCDF13D56 /* ReadmeActionSection.m */; };
-		2E7B629B9B167DE44FE5EF3A /* SDWebImage.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE6FAA10D6D23B01068CC18C /* SDWebImage.xcframework */; };
 		2F47A9B731082F7924EFC909 /* CustomInAppMessagePresenter.m in Sources */ = {isa = PBXBuildFile; fileRef = 94150E2BB7ABD75FD0130D92 /* CustomInAppMessagePresenter.m */; };
 		2F76DFE8CDF0AE9EC4BB4AC9 /* BrazeNotificationService.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 30D72A9C07BEDB9E09FAE84D /* BrazeNotificationService.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		32147D3B7AAB40B41F664A5F /* BrazeKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = EE1AFA11EB03A5B1BEA614A2 /* BrazeKit.xcframework */; };
@@ -66,7 +64,6 @@
 		4872414E0D8A0248573718CE /* BrazeKit.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = EE1AFA11EB03A5B1BEA614A2 /* BrazeKit.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		494B43DC45CECDE1E0479BEB /* ReadmeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C7CD7AB410DAB0417F872BA8 /* ReadmeViewController.m */; };
 		495BF744D66F999FF8B4A4AC /* empty-file.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3DEEEEC6C495A8FB90C87DF /* empty-file.swift */; };
-		4A834E11332EE6C21B17F9DE /* SDWebImage.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = CE6FAA10D6D23B01068CC18C /* SDWebImage.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		4B40D5B73D1B42266A4125F4 /* ReadmeTextField.m in Sources */ = {isa = PBXBuildFile; fileRef = 415BE315C32FB37669D28D41 /* ReadmeTextField.m */; };
 		4E5A3E6B086DCDA601A8A014 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AEF0FF04032299A31D37CDE4 /* Assets.xcassets */; };
 		4F248ABCE70D894092B1DD59 /* BrazeUI.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CF2ED58955148E8CDC8E8666 /* BrazeUI.xcframework */; };
@@ -91,6 +88,8 @@
 		68D9FE94418D0B5F1F72030E /* empty-file.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3DEEEEC6C495A8FB90C87DF /* empty-file.swift */; };
 		68F4DFCF05663ED0A9594194 /* BrazePushStory.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 57FB3263FD36197097B5BE6D /* BrazePushStory.xcframework */; };
 		699FAE89EED5EF3C2EBCD51F /* BRZGIFViewProvider+SDWebImage.m in Sources */ = {isa = PBXBuildFile; fileRef = DA8BB8D0C42DD214E799D07D /* BRZGIFViewProvider+SDWebImage.m */; };
+		6AC0745C7C9B44460658D4DE /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = B3891B557976FAC27CC14A69 /* SDWebImage */; };
+		6E917E6B21BBC542D7F3245B /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = 7643F6460EDBA953F1E091BD /* SDWebImage */; };
 		6FD038989CBFFFF22C8255EF /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C8D7F1FE2EE80796BE4B2B76 /* main.m */; };
 		70C45DFD25CDCD4F8E312052 /* ReadmeTextField.m in Sources */ = {isa = PBXBuildFile; fileRef = 415BE315C32FB37669D28D41 /* ReadmeTextField.m */; };
 		71346C809E2D6E543E0243CE /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C077AD37A900EE0D77483640 /* AppDelegate.m */; };
@@ -105,8 +104,6 @@
 		8B0FD329DA9C8718F16815A6 /* empty-file.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3DEEEEC6C495A8FB90C87DF /* empty-file.swift */; };
 		8CF50D30A2CDC7546362F501 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 4FE136ACE6CEBDCB80A043F8 /* AppDelegate.m */; };
 		8D46DC758445E0040EFA3E71 /* empty-file.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3DEEEEC6C495A8FB90C87DF /* empty-file.swift */; };
-		8DDEB1B60181565B4B68844F /* SDWebImage.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = CE6FAA10D6D23B01068CC18C /* SDWebImage.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		8E063012B69E9A6DB62071E7 /* SDWebImage.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE6FAA10D6D23B01068CC18C /* SDWebImage.xcframework */; };
 		8F6C598DEE7AB13D7855FA19 /* ReadmeActionSection.m in Sources */ = {isa = PBXBuildFile; fileRef = 7031E83CAC48BA8CCDF13D56 /* ReadmeActionSection.m */; };
 		903EF695F4D9847B353F5C3A /* ReadmeTextField.m in Sources */ = {isa = PBXBuildFile; fileRef = 415BE315C32FB37669D28D41 /* ReadmeTextField.m */; };
 		9113FB5F9C9F3DD15C140945 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C8D7F1FE2EE80796BE4B2B76 /* main.m */; };
@@ -133,7 +130,6 @@
 		A98E24571AF48455406D015A /* BrazeLocation.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5CBF91DFBE0824E25FEE7BDC /* BrazeLocation.xcframework */; };
 		AB0AE5B51A604444894A4DFF /* empty-file.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3DEEEEC6C495A8FB90C87DF /* empty-file.swift */; };
 		AB75D2D9D2BAA20492CA9DBC /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 95ACBEAE19ACF0BAFECD47EB /* UserNotifications.framework */; };
-		ABF1F31F7041A132A89676CC /* SDWebImage.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = CE6FAA10D6D23B01068CC18C /* SDWebImage.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		AC32E040EA40593D79864CE7 /* BannerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 20416C7FFD4B8664473D47F6 /* BannerViewController.m */; };
 		AC42EEC63BB5C2C2E2B14DCF /* BrazeNotificationService.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 30D72A9C07BEDB9E09FAE84D /* BrazeNotificationService.xcframework */; };
 		AE1DA3ADF30A1A8DA05C2DCC /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = C8D7F1FE2EE80796BE4B2B76 /* main.m */; };
@@ -173,6 +169,7 @@
 		DA47B24FA215F807B70B8D4C /* BrazeUI.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CF2ED58955148E8CDC8E8666 /* BrazeUI.xcframework */; };
 		DB6243031FC44C67ECF426C9 /* BrazeKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = EE1AFA11EB03A5B1BEA614A2 /* BrazeKit.xcframework */; };
 		DB69EE6A2F7CFBBBF98133B4 /* ReadmeActionSection.m in Sources */ = {isa = PBXBuildFile; fileRef = 7031E83CAC48BA8CCDF13D56 /* ReadmeActionSection.m */; };
+		DC8335B7106D6914CAA9F640 /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = 63B5E6E5B255FF6D08577252 /* SDWebImage */; };
 		DCA35F3923F60DC1D453E42C /* Credentials.m in Sources */ = {isa = PBXBuildFile; fileRef = 300EE8F0E93BE17A2E191D94 /* Credentials.m */; };
 		DD35737260E6BFFDC78AC17B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AEF0FF04032299A31D37CDE4 /* Assets.xcassets */; };
 		DE66BFDE32EB372AF8558C27 /* BrazeKit.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = EE1AFA11EB03A5B1BEA614A2 /* BrazeKit.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
@@ -188,11 +185,9 @@
 		EAAE90780460DB91BC0C4590 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AEF0FF04032299A31D37CDE4 /* Assets.xcassets */; };
 		EB7536502D67CCB65822BA3B /* ReadmeActionSection.m in Sources */ = {isa = PBXBuildFile; fileRef = 7031E83CAC48BA8CCDF13D56 /* ReadmeActionSection.m */; };
 		EC7AD29DA6734849DEC75FEC /* Readme.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D9AEB92C8612C8AD37E9358 /* Readme.m */; };
-		EE1C5AC0018BC5820B5567CF /* SDWebImage.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE6FAA10D6D23B01068CC18C /* SDWebImage.xcframework */; };
 		EE2401A1CC90B3345394100F /* BrazeKit.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = EE1AFA11EB03A5B1BEA614A2 /* BrazeKit.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		EF8AD0645D4E94D60D5F45B6 /* Credentials.m in Sources */ = {isa = PBXBuildFile; fileRef = 300EE8F0E93BE17A2E191D94 /* Credentials.m */; };
 		F055ADAE687B7960CD7FA273 /* ReadmeTextField.m in Sources */ = {isa = PBXBuildFile; fileRef = 415BE315C32FB37669D28D41 /* ReadmeTextField.m */; };
-		F12A0D7DD1578FB848CEDC93 /* SDWebImage.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE6FAA10D6D23B01068CC18C /* SDWebImage.xcframework */; };
 		F1BF2021767D89A627284ECA /* BrazeKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = EE1AFA11EB03A5B1BEA614A2 /* BrazeKit.xcframework */; };
 		F1C82E3A54D70ABADDD0E3B2 /* Credentials.m in Sources */ = {isa = PBXBuildFile; fileRef = 300EE8F0E93BE17A2E191D94 /* Credentials.m */; };
 		F278FE43E1164E5876B35C5C /* BrazeKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = EE1AFA11EB03A5B1BEA614A2 /* BrazeKit.xcframework */; };
@@ -201,6 +196,7 @@
 		F4614BFB3B0846850399E6D3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AEF0FF04032299A31D37CDE4 /* Assets.xcassets */; };
 		F5C02C610C21E08ECCB96665 /* BrazeKit.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = EE1AFA11EB03A5B1BEA614A2 /* BrazeKit.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		F6E3AC08FFA89A90445C354F /* empty-file.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3DEEEEC6C495A8FB90C87DF /* empty-file.swift */; };
+		FA66B6EF0C8AFCB561F02264 /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = D4041FBB165FC2D7FD0D88CF /* SDWebImage */; };
 		FC8A419CB477428EFE88152F /* BrazeKit.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = EE1AFA11EB03A5B1BEA614A2 /* BrazeKit.xcframework */; };
 		FD12306795E4DAAE687EFFA4 /* Readme.m in Sources */ = {isa = PBXBuildFile; fileRef = 6275BCD0F7BFAE11D061D807 /* Readme.m */; };
 		FD2CA8755785E55D2B350DF1 /* BrazeKit.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = EE1AFA11EB03A5B1BEA614A2 /* BrazeKit.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
@@ -317,7 +313,6 @@
 			files = (
 				4872414E0D8A0248573718CE /* BrazeKit.xcframework in Embed Frameworks */,
 				CE612F2C86E1ADBA2F8E11D7 /* BrazeUI.xcframework in Embed Frameworks */,
-				19D763FBDBE6F22159EB11A8 /* SDWebImage.xcframework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -352,7 +347,6 @@
 			files = (
 				E2109A70C987CEC2380E8783 /* BrazeKit.xcframework in Embed Frameworks */,
 				C3F8495FFF3C02CBDB5AFD83 /* BrazeUI.xcframework in Embed Frameworks */,
-				4A834E11332EE6C21B17F9DE /* SDWebImage.xcframework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -400,7 +394,6 @@
 			files = (
 				FD2CA8755785E55D2B350DF1 /* BrazeKit.xcframework in Embed Frameworks */,
 				10FF571C9D3C8ABC35C2CD77 /* BrazeUI.xcframework in Embed Frameworks */,
-				ABF1F31F7041A132A89676CC /* SDWebImage.xcframework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -446,7 +439,6 @@
 			files = (
 				974B89FF706CF122F26F8EEE /* BrazeKit.xcframework in Embed Frameworks */,
 				CAE404CB0DAA7D1FF65AB4FB /* BrazeUI.xcframework in Embed Frameworks */,
-				8DDEB1B60181565B4B68844F /* SDWebImage.xcframework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -558,7 +550,6 @@
 		C8C08D42B59F5F32AA97F4C3 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		C8D7F1FE2EE80796BE4B2B76 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		CA17AE59275C5704E7F92785 /* Readme.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Readme.m; sourceTree = "<group>"; };
-		CE6FAA10D6D23B01068CC18C /* SDWebImage.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = SDWebImage.xcframework; path = "braze-swift-sdk-prebuilt/static/SDWebImage.xcframework"; sourceTree = "<group>"; };
 		CF2ED58955148E8CDC8E8666 /* BrazeUI.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = BrazeUI.xcframework; path = "braze-swift-sdk-prebuilt/static/BrazeUI.xcframework"; sourceTree = "<group>"; };
 		D04CF4513AB119A7A021922F /* ReadmeAction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ReadmeAction.h; sourceTree = "<group>"; };
 		DA8BB8D0C42DD214E799D07D /* BRZGIFViewProvider+SDWebImage.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "BRZGIFViewProvider+SDWebImage.m"; sourceTree = "<group>"; };
@@ -581,7 +572,7 @@
 			files = (
 				0ECDB684C71C7BD798DBE858 /* BrazeKit.xcframework in Frameworks */,
 				4F248ABCE70D894092B1DD59 /* BrazeUI.xcframework in Frameworks */,
-				2E7B629B9B167DE44FE5EF3A /* SDWebImage.xcframework in Frameworks */,
+				FA66B6EF0C8AFCB561F02264 /* SDWebImage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -626,7 +617,7 @@
 			files = (
 				799207DEB712E13B6E05DE2C /* BrazeKit.xcframework in Frameworks */,
 				D4B49E6449CB7D4948F8DA4E /* BrazeUI.xcframework in Frameworks */,
-				EE1C5AC0018BC5820B5567CF /* SDWebImage.xcframework in Frameworks */,
+				6E917E6B21BBC542D7F3245B /* SDWebImage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -644,7 +635,7 @@
 			files = (
 				569177D8B0AC23B87E50AD9B /* BrazeKit.xcframework in Frameworks */,
 				40D7B28F3472BA18FC36845E /* BrazeUI.xcframework in Frameworks */,
-				F12A0D7DD1578FB848CEDC93 /* SDWebImage.xcframework in Frameworks */,
+				DC8335B7106D6914CAA9F640 /* SDWebImage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -662,7 +653,7 @@
 			files = (
 				32147D3B7AAB40B41F664A5F /* BrazeKit.xcframework in Frameworks */,
 				DA47B24FA215F807B70B8D4C /* BrazeUI.xcframework in Frameworks */,
-				8E063012B69E9A6DB62071E7 /* SDWebImage.xcframework in Frameworks */,
+				6AC0745C7C9B44460658D4DE /* SDWebImage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -882,7 +873,6 @@
 				30D72A9C07BEDB9E09FAE84D /* BrazeNotificationService.xcframework */,
 				57FB3263FD36197097B5BE6D /* BrazePushStory.xcframework */,
 				CF2ED58955148E8CDC8E8666 /* BrazeUI.xcframework */,
-				CE6FAA10D6D23B01068CC18C /* SDWebImage.xcframework */,
 				95ACBEAE19ACF0BAFECD47EB /* UserNotifications.framework */,
 				6AF0BA96142C82245D7AE052 /* UserNotificationsUI.framework */,
 			);
@@ -1110,6 +1100,7 @@
 			);
 			name = ContentCardUI;
 			packageProductDependencies = (
+				D4041FBB165FC2D7FD0D88CF /* SDWebImage */,
 			);
 			productName = ContentCardUI;
 			productReference = 8FDDEDFBD839855424A46CD3 /* ContentCardUI.app */;
@@ -1153,6 +1144,7 @@
 			);
 			name = "ContentCardUI-Customization";
 			packageProductDependencies = (
+				63B5E6E5B255FF6D08577252 /* SDWebImage */,
 			);
 			productName = "ContentCardUI-Customization";
 			productReference = 7DEA0C6639997814399BC75B /* ContentCardUI-Customization.app */;
@@ -1212,6 +1204,7 @@
 			);
 			name = InAppMessageUI;
 			packageProductDependencies = (
+				7643F6460EDBA953F1E091BD /* SDWebImage */,
 			);
 			productName = InAppMessageUI;
 			productReference = 94272233486EA1A8ABB554F2 /* InAppMessageUI.app */;
@@ -1232,6 +1225,7 @@
 			);
 			name = "InAppMessageUI-Customization";
 			packageProductDependencies = (
+				B3891B557976FAC27CC14A69 /* SDWebImage */,
 			);
 			productName = "InAppMessageUI-Customization";
 			productReference = 3AFA91B6028D67A3FDF7B083 /* InAppMessageUI-Customization.app */;
@@ -1387,6 +1381,9 @@
 			);
 			mainGroup = 8874B743254957ACFCD861C9;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				68EE4658167F9B9FB57B4A2F /* XCRemoteSwiftPackageReference "SDWebImage" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 13009E976DB1B5F59E67256D /* Products */;
 			projectDirPath = "";
@@ -1920,11 +1917,11 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.braze.InAppMessageUI;
 				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator appletvos appletvsimulator xros xrsimulator";
 				SUPPORTS_MACCATALYST = YES;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2,3,7";
 			};
 			name = Debug;
 		};
@@ -2154,11 +2151,11 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.braze.InAppMessageUI;
 				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator appletvos appletvsimulator xros xrsimulator";
 				SUPPORTS_MACCATALYST = YES;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2,3,7";
 			};
 			name = Release;
 		};
@@ -2920,6 +2917,40 @@
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		68EE4658167F9B9FB57B4A2F /* XCRemoteSwiftPackageReference "SDWebImage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImage";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.19.7;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		63B5E6E5B255FF6D08577252 /* SDWebImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 68EE4658167F9B9FB57B4A2F /* XCRemoteSwiftPackageReference "SDWebImage" */;
+			productName = SDWebImage;
+		};
+		7643F6460EDBA953F1E091BD /* SDWebImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 68EE4658167F9B9FB57B4A2F /* XCRemoteSwiftPackageReference "SDWebImage" */;
+			productName = SDWebImage;
+		};
+		B3891B557976FAC27CC14A69 /* SDWebImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 68EE4658167F9B9FB57B4A2F /* XCRemoteSwiftPackageReference "SDWebImage" */;
+			productName = SDWebImage;
+		};
+		D4041FBB165FC2D7FD0D88CF /* SDWebImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 68EE4658167F9B9FB57B4A2F /* XCRemoteSwiftPackageReference "SDWebImage" */;
+			productName = SDWebImage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = C9B4EA2C3E8F6AF9580434A9 /* Project object */;
 }

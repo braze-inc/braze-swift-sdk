@@ -10,12 +10,6 @@ Follow the instructions below for your preferred integration method to get start
 - Navigate to the `Swift` or `ObjC` directory
 - Open `Examples-SwiftPM.xcodeproj`
 
-#### CocoaPods
-
-- Navigate to the `Swift` or `ObjC` directory
-- Run `pod install`
-- Open `Examples-CocoaPods.xcworkspace`
-
 #### Manual Integration
 
 - Navigate to the `Swift` or `ObjC` directory
@@ -67,9 +61,9 @@ Follow the instructions below for your preferred integration method to get start
 
 #### InAppMessageUI
 
-- iOS, visionOS, Mac Catalyst.
+- iOS, visionOS, tvOS, Mac Catalyst.
 - Swift, Objective-C.
-- Demonstrates how to use the Braze provided In-App Message UI.
+- Demonstrates how to use the Braze provided In-App Message UI. On tvOS, only modal and modal image in-app messages are supported.
 - Related tutorial: [In-App Messages](https://braze-inc.github.io/braze-swift-sdk/tutorials/braze/c1-inappmessageui).
 
 #### InAppMessageUI-Customization

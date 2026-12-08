@@ -60,7 +60,6 @@ Xcode|26.0+ (17A324)
 
 ## Package Managers
 - Swift Package Manager
-- CocoaPods
 
 ## Libraries
 
@@ -71,13 +70,14 @@ The following table describes each library in the Braze Swift SDK.
 |                                                                                                                             | iOS |     tvOS      | macCatalyst |   visionOS    |
 |-----------------------------------------------------------------------------------------------------------------------------|:---:|:-------------:|:-----------:|:-------------:|
 | **BrazeKit**</br> _Main SDK library providing support for [analytics] and [push notifications]._                            |  ✅  | ✅<sup>1</sup> |      ✅      |       ✅       |
-| **BrazeUI**</br> _Braze-provided user interface library for [In-App Messages] and [Content Cards]._                         |  ✅  |      n/a      |      ✅      |       ✅       |
-| **BrazeLocation**</br> _Location library providing support for [location analytics and geofence monitoring]._               |  ✅  | ✅<sup>2</sup> |      ✅      | ✅<sup>2</sup> |
+| **BrazeUI**</br> _Braze-provided user interface library for [In-App Messages] and [Content Cards]._                         |  ✅  | ✅<sup>2</sup> |      ✅      |       ✅       |
+| **BrazeLocation**</br> _Location library providing support for [location analytics and geofence monitoring]._               |  ✅  | ✅<sup>3</sup> |      ✅      | ✅<sup>3</sup> |
 | **BrazeNotificationService**</br> _Notification service extension library providing support for [rich push notifications]._ |  ✅  |      n/a      |      ✅      |       ✅       |
 | **BrazePushStory**</br> _Notification content extension library providing support for [Push Stories]._                      |  ✅  |      n/a      |      ✅      |       ✅       |
 
 <sup>1</sup> _Push notifications not supported on tvOS_</br>
-<sup>2</sup> _Geofence monitoring not supported on tvOS and visionOS_
+<sup>2</sup> _On tvOS, in-app messages support modal and modal image messages only. Content Cards and Banners UI are not available on tvOS_</br>
+<sup>3</sup> _Geofence monitoring not supported on tvOS and visionOS_</br>
 
 [analytics]: https://www.braze.com/docs/user_guide/data_and_analytics/user_data_collection/sdk_data_collection/
 [push notifications]: https://www.braze.com/docs/user_guide/message_building_by_channel/push

@@ -137,10 +137,22 @@ extension String {
 
 }
 
-// The colors, `brazeResolvedColor`, and `UICornerCurve` init below back Content Cards / in-app
-// message cell styling, both of which are unavailable on tvOS (see `ContentCardUI` and
-// `InAppMessageUI`), and reference system colors (`.systemGray2`, `.systemGroupedBackground`,
-// etc.) and `UICornerCurve` that don't exist on tvOS.
+extension UIColor {
+
+  static var brazeLabel: UIColor {
+    .label
+  }
+
+  func brazeResolvedColor(with traitCollection: UITraitCollection) -> UIColor {
+    self.resolvedColor(with: traitCollection)
+  }
+
+}
+
+// The colors and `UICornerCurve` init below back Content Cards / in-app
+// message cell styling. Content Cards are unavailable on tvOS (see `ContentCardUI`), and these
+// reference system colors (`.systemGray2`, `.systemGroupedBackground`, etc.), gesture recognizer
+// helpers, and `UICornerCurve` that don't exist on tvOS.
 #if !os(tvOS)
 
   extension UIColor {
@@ -182,18 +194,6 @@ extension String {
 
     static var brazeRetryButtonColor: UIColor {
       .secondarySystemFill
-    }
-
-    static var brazeLabel: UIColor {
-      .label
-    }
-
-  }
-
-  extension UIColor {
-
-    func brazeResolvedColor(with traitCollection: UITraitCollection) -> UIColor {
-      self.resolvedColor(with: traitCollection)
     }
 
   }

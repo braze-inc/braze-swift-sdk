@@ -1,3 +1,73 @@
+## 20.0.0
+
+##### Breaking
+- Removes the deprecated `BrazeKitCompat` and `BrazeUICompat` libraries. Use [`BrazeKit`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazekit) and [`BrazeUI`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazeui) instead.
+  - The SDK no longer includes `SDWebImage`. To keep GIF support in `BrazeUI`, add `SDWebImage` (or another GIF library) to your app and provide a `GIFViewProvider`, as described in the [GIF support guide](https://braze-inc.github.io/braze-swift-sdk/tutorials/braze/c3-gif-support).
+- Discontinues support for CocoaPods. New releases, including this one, are no longer published to the CocoaPods trunk registry.
+  - Migrate to [Swift Package Manager or manual integration](https://www.braze.com/docs/developer_guide/sdk_integration?sdktab=swift) to continue receiving the latest versions for this SDK.
+  - Existing CocoaPods releases are unaffected and remain available.
+- [`changeUser(userId:)`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazekit/braze/changeuser(userid:sdkauthsignature:fileid:line:)) now rejects user IDs longer than 987 bytes and does not change users.
+  - Previously, user IDs longer than 997 bytes were truncated to 997 bytes, and the SDK changed to the truncated user ID.
+  - This updated behavior matches the Android and Web SDKs.
+  - User IDs already stored on the device are not affected.
+- Removes the following deprecated APIs:
+  - Resources:
+    - `Braze.acknowledgments`. Use `Braze.Resources.acknowledgments` (`BRZResources.acknowledgments`) instead.
+    - `Braze.license`. Use `Braze.Resources.license` (`BRZResources.license`) instead.
+    - `BrazeKit.overrideResourceBundle` and `BrazeUI.overrideResourceBundle`. Use `overrideResourcesBundle` instead.
+  - Feature Flags:
+    - `Braze.FeatureFlag.jsonObjectProperty(key:)`. Use `jsonProperty(key:)` instead.
+    - `Braze.FeatureFlag.jsonStringProperty(key:)`. Use `jsonProperty(key:type:decoder:)` to decode into a custom type.
+  - User:
+    - `Braze.User.id(queue:completion:)` and `Braze.User.id() async`. Use `Braze.User.id` instead.
+    - `Braze.User.setCustomAttributeArray(key:array:)`. Use `setCustomAttribute(key:array:)` instead.
+    - `Braze.User.addToCustomAttributeArray(key:value:)`. Use `addToCustomAttributeStringArray(key:value:)` instead.
+    - `Braze.User.removeFromCustomAttributeArray(key:value:)`. Use `removeFromCustomAttributeStringArray(key:value:)` instead.
+  - Delayed initialization:
+    - `Braze._prepareForDelayedInitialization(pushAutomation:)`. Use `Braze.prepareForDelayedInitialization()` instead.
+  - Content Cards and In-App Messages:
+    - `Braze.ContentCardRaw.from(json:)`. Use `decoding(json:)` instead.
+    - `Braze.WebViewBridge.QueryHandler.process(url:logBodyClick:)`. Use `processInAppMessageURL(_:logBodyClick:)` instead.
+    - `uri` on `Braze.ContentCard.ClickAction` and `Braze.InAppMessage.ClickAction`. Use `url` instead.
+    - `imageUri` on `Braze.InAppMessage.ModalImage`, `Full` and `FullImage`. Use `imageURL` instead.
+    - `Braze.InAppMessage.Themes.default`. Use `defaults` instead.
+  - Configuration:
+    - `Braze.Configuration.Api.SdkMetadata` and `addSdkMetadata(_:)`. Use `SDKMetadata` and `addSDKMetadata(_:)` instead.
+    - `Braze.Configuration.Api.Flavor` and `flavor`. Use `SDKFlavor` and `sdkFlavor` instead.
+    - `Braze.Configuration.Location.brazeLocation`. Use `brazeLocationProvider` instead.
+    - `Braze.Configuration.DeviceProperty.resolution` and its Objective-C equivalent `BRZDeviceProperty.resolution`.
+  - Device ID:
+    - `Braze.Configuration.useUUIDAsDeviceId`. The SDK now always uses a randomly generated UUID as the device ID.
+      - Device IDs previously persisted from the `identifierForVendor` (IDFV) continue to be respected until local persistence is cleared.
+    - `Braze.deviceId(queue:completion:)` and `Braze.deviceId() async`. Use `Braze.deviceId` instead.
+  - Live Activities:
+    - `braze.liveActivities.optOutPushToStart(type:)`. Use [`braze.liveActivities.unregisterPushToStart(types:completion:)`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazekit/braze/liveactivities-swift.class/unregisterpushtostart(types:completion:)) instead.
+  - GIF support in BrazeUI:
+    - `gifViewProvider`. Use `GIFViewProvider.shared` instead.
+    - `GIFViewProvider.default`. Use `GIFViewProvider.nonAnimating` instead.
+
+##### Fixed
+- `subscribeToEvents` for Content Cards, Banners, and Feature Flags no longer reports the feature as disabled before the saved server configuration has loaded. The subscription waits for that configuration, then replays the current cache when the feature is enabled, or reports one feature-disabled error when it is not.
+
+##### Added
+- SDK logs now use one OSLog category per feature instead of a single `braze` category. Messages not tied to a feature use the `Braze` category. The categories are:
+  - `User`
+  - `Session`
+  - `Events`
+  - `Network (API)`
+  - `Network (Realtime)`
+  - `InAppMessages`
+  - `ContentCards`
+  - `Banners`
+  - `FeatureFlags`
+  - `Push`
+  - `Location`
+  - `LiveActivities`
+- Adds tvOS support for in-app messages.
+  - `BrazeUI` is now built and distributed for tvOS: the framework target and the xcframework (`appletvos`, `appletvsimulator`) cover it.
+  - tvOS supports modal and modal image in-app messages, presented with [`BrazeInAppMessageUI.TVModalView`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazeui/brazeinappmessageui/tvmodalview) and [`BrazeInAppMessageUI.TVModalImageView`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazeui/brazeinappmessageui/tvmodalimageview); other message types are not displayed and report `BrazeInAppMessageUI.Error.unsupportedMessageType`.
+    - Modals on tvOS are not scrollable; headers will be truncated at one line and long body text will be truncated.
+
 ## 19.2.0
 
 ##### Fixed

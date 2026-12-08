@@ -34,7 +34,7 @@ import UIKit
       let text = text ?? "\(Int(width))x\(Int(height))"
 
       // Draw image to png data
-      let format = UIGraphicsImageRendererFormat.default()
+      let format = UIGraphicsImageRendererFormat()
       format.scale = 1
       let data = UIGraphicsImageRenderer(size: frame.size, format: format).pngData { ctx in
         backgroundColor.set()

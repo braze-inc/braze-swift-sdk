@@ -1,5 +1,0 @@
-/* Content Cards Context Labels */
-"Appboy.content-cards.done-button.title" = "Готово";
-"Appboy.content-cards.no-card.text" = "Оновлення недоступні.\nПеревірте знову пізніше.";
-"Appboy.content-cards.no-connection.title" = "Помилка підключення";
-"Appboy.content-cards.no-connection.message" = "Не вдається встановити підключення до мережі.\nСпробуйте ще раз пізніше.";

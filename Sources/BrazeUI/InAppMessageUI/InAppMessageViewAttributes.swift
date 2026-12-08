@@ -1,11 +1,13 @@
-#if !os(tvOS)
+import BrazeKit
 
-  import BrazeKit
+extension BrazeInAppMessageUI {
 
-  extension BrazeInAppMessageUI {
-
-    /// The customizable attributes of an in-app message view, one case per message type.
-    public enum ViewAttributes: Sendable {
+  /// The customizable attributes of an in-app message view, one case per message type.
+  public enum ViewAttributes: Sendable {
+    #if os(tvOS)
+      case tvModal(TVModalView.Attributes)
+      case tvModalImage(TVModalImageView.Attributes)
+    #else
       case slideup(SlideupView.Attributes)
       case modal(ModalView.Attributes)
       case modalImage(ModalImageView.Attributes)
@@ -14,7 +16,31 @@
       #if canImport(WebKit)
         case html(HtmlView.Attributes)
       #endif
+    #endif
 
+    #if os(tvOS)
+      public var tvModal: TVModalView.Attributes? {
+        get {
+          guard case .tvModal(let tvModal) = self else { return nil }
+          return tvModal
+        }
+        set {
+          guard let tvModal = newValue, case .tvModal = self else { return }
+          self = .tvModal(tvModal)
+        }
+      }
+
+      public var tvModalImage: TVModalImageView.Attributes? {
+        get {
+          guard case .tvModalImage(let tvModalImage) = self else { return nil }
+          return tvModalImage
+        }
+        set {
+          guard let tvModalImage = newValue, case .tvModalImage = self else { return }
+          self = .tvModalImage(tvModalImage)
+        }
+      }
+    #else
       public var slideup: SlideupView.Attributes? {
         get {
           guard case .slideup(let slideup) = self else { return nil }
@@ -82,8 +108,21 @@
           }
         }
       #endif
+    #endif
 
-      public static func defaults(for message: Braze.InAppMessage) -> Self? {
+    public static func defaults(for message: Braze.InAppMessage) -> Self? {
+      #if os(tvOS)
+        switch message {
+        case .modal:
+          return .tvModal(.defaults)
+        case .modalImage:
+          return .tvModalImage(.defaults)
+        case .slideup, .full, .fullImage, .html, .control:
+          return nil
+        @unknown default:
+          return nil
+        }
+      #else
         switch message {
         case .slideup:
           return .slideup(.defaults)
@@ -106,9 +145,8 @@
         @unknown default:
           return nil
         }
-      }
+      #endif
     }
-
   }
 
-#endif
+}

@@ -1,16 +1,25 @@
-#if !os(tvOS)
+import UIKit
 
-  import UIKit
+extension BrazeInAppMessageUI {
 
-  extension BrazeInAppMessageUI {
+  /// The in-app message container view.
+  ///
+  /// This view is keyboard aware and updates its frame to take all available space. When the
+  /// keyboard is hidden, the view edges extends past the safe area.
+  ///
+  /// On tvOS there is no software keyboard to avoid, so the view always takes all available space.
+  open class ContainerView: UIView {
 
-    /// The in-app message container view.
-    ///
-    /// This view is keyboard aware and updates its frame to take all available space. When the
-    /// keyboard is hidden, the view edges extends past the safe area.
-    open class ContainerView: UIView {
+    // MARK: - LifeCycle
 
-      // MARK: - LifeCycle
+    #if os(tvOS)
+
+      /// Creates and returns a container view.
+      public init() {
+        super.init(frame: .zero)
+      }
+
+    #else
 
       /// Creates and returns a container view initialized with a keyboard frame notifier.
       /// - Parameter keyboard: The keyboard frame notifier.
@@ -22,37 +31,43 @@
         }
       }
 
-      required public init?(coder: NSCoder) {
-        fatalError("init(coder:) has not been implemented")
-      }
-
       deinit {
         runOnMainActorIsolated { [id = ObjectIdentifier(self), keyboard] in
           keyboard.unsubscribe(identifier: id)
         }
       }
 
-      // MARK: - Layout
+    #endif
 
-      open var layoutConstraintsInstalled = false
-      open var bottomConstraint: NSLayoutConstraint?
+    required public init?(coder: NSCoder) {
+      fatalError("init(coder:) has not been implemented")
+    }
 
-      open override func layoutSubviews() {
-        super.layoutSubviews()
-        installLayoutConstraintsIfNeeded()
-      }
+    // MARK: - Layout
 
-      open func installLayoutConstraintsIfNeeded() {
-        if layoutConstraintsInstalled { return }
-        layoutConstraintsInstalled = true
+    open var layoutConstraintsInstalled = false
+    open var bottomConstraint: NSLayoutConstraint?
 
-        anchors.edges.pin(axis: .horizontal)
-        anchors.top.pin()
-        bottomConstraint = anchors.bottom.pin()
-        superview?.layoutIfNeeded()
+    open override func layoutSubviews() {
+      super.layoutSubviews()
+      installLayoutConstraintsIfNeeded()
+    }
 
+    open func installLayoutConstraintsIfNeeded() {
+      if layoutConstraintsInstalled { return }
+      layoutConstraintsInstalled = true
+
+      anchors.edges.pin(axis: .horizontal)
+      anchors.top.pin()
+      bottomConstraint = anchors.bottom.pin()
+      superview?.layoutIfNeeded()
+
+      #if !os(tvOS)
         updateConstraintsForKeyboard()
-      }
+      #endif
+    }
+
+    #if !os(tvOS)
 
       // MARK: - Keyboard
 
@@ -84,14 +99,14 @@
         )
       }
 
-      // MARK: - Touch
+    #endif
 
-      open override func point(inside point: CGPoint, with event: UIEvent?) -> Bool {
-        subviews.first?.point(inside: convert(point, to: subviews.first), with: event) ?? false
-      }
+    // MARK: - Touch
 
+    open override func point(inside point: CGPoint, with event: UIEvent?) -> Bool {
+      subviews.first?.point(inside: convert(point, to: subviews.first), with: event) ?? false
     }
 
   }
 
-#endif
+}
