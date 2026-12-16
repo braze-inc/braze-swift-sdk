@@ -3,7 +3,7 @@
   <img width="480" alt="Braze Logo" src=".github/assets/logo-dark.png#gh-dark-mode-only" />
 </p>
 
-# Braze Swift SDK [![latest release](https://img.shields.io/github/v/tag/braze-inc/braze-swift-sdk?label=latest%20release&color=300266)](https://github.com/braze-inc/braze-swift-sdk/releases) [![Static Badge](https://img.shields.io/badge/DocC-801ed7)](https://braze-inc.github.io/braze-swift-sdk)
+# Braze Swift SDK [![latest release](https://img.shields.io/github/v/tag/braze-inc/braze-swift-sdk?label=latest%20release&color=300266)](https://github.com/braze-inc/braze-swift-sdk/releases) [![Static Badge](https://img.shields.io/badge/DocC-801ed7)](https://braze-inc.github.io/braze-swift-sdk/documentation/brazekit/)
 
 To learn more, see the following resources:
 

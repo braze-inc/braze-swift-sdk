@@ -1,3 +1,25 @@
+## 20.0.1
+
+##### Fixed
+- Fixes an issue where an in-app message becomes hidden after a view controller presented over it was dismissed, blocking touches to the app.
+- Fixes the Content Card and Banner analytics methods that require a `Braze` instance, where enqueued impression, click, and dismiss events were not emitted to their event subscribers.
+  - This affects the following APIs:
+    - [`logImpression(using:)`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazekit/braze/contentcard/logimpression(using:)), [`logClick(using:)`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazekit/braze/contentcard/logclick(using:)), and [`logDismissed(using:)`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazekit/braze/contentcard/logdismissed(using:)) on `Braze.ContentCard`
+    - [`logImpression(using:)`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazekit/braze/contentcardraw/logimpression(using:)), [`logClick(using:)`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazekit/braze/contentcardraw/logclick(using:)), and [`logDismissed(using:)`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazekit/braze/contentcardraw/logdismissed(using:)) on `Braze.ContentCardRaw`
+    - [`logImpression(using:)`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazekit/braze/banner/logimpression(using:)), [`logClick(buttonId:using:)`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazekit/braze/banner/logclick(buttonid:using:)), and [`dismiss(using:)`](https://braze-inc.github.io/braze-swift-sdk/documentation/brazekit/braze/banner/dismiss(using:)) on `Braze.Banner`
+  - This issue did not affect whether the events were logged to the Braze backend, only whether they published to the event subscribers.
+- Fixes Banners emitting an extra enqueued impression event to event subscribers when an impression was already logged for that banner.
+  - The SDK still sent only one impression per banner per session to the Braze backend. Only the subscriber event was duplicated.
+  - This now matches the Android SDK's behavior.
+- Fixes an issue where a session could stay open for an extended period if the current time was earlier than the session's start time. For example, if the device clock was manually set ahead when the session started and then set back.
+  - This prevented the SDK from triggering session starts and its corresponding automatic syncs, such as refreshing in-app message triggers, until the current time passed the original start time.
+  - A new session now starts in this case. A session that ends this way reports a duration of 0 seconds.
+
+##### Changed
+- `logCustomEvent` and `logPurchase` kept `nil` and `NSNull` property values and sent them as JSON null, including values nested in objects and arrays. The SDK previously omitted those values.
+  - A present null property matched an in-app message trigger existence filter and did not match a does-not-exist filter.
+- `logEcommerceEvent` kept `nil` and `NSNull` values in event and product `metadata` and sent them as JSON null. Optional fields that were not set are still omitted.
+
 ## 20.0.0
 
 ##### Breaking

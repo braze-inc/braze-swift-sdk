@@ -53,8 +53,16 @@ extension BrazeInAppMessageUI {
       installLayoutConstraintsIfNeeded()
     }
 
+    /// UIKit discards the constraints to the superview when the view is moved, e.g. when a
+    /// `.fullScreen` modal is presented over the message.
+    open override func didMoveToSuperview() {
+      super.didMoveToSuperview()
+      layoutConstraintsInstalled = false
+      setNeedsLayout()
+    }
+
     open func installLayoutConstraintsIfNeeded() {
-      if layoutConstraintsInstalled { return }
+      guard !layoutConstraintsInstalled, superview != nil else { return }
       layoutConstraintsInstalled = true
 
       anchors.edges.pin(axis: .horizontal)

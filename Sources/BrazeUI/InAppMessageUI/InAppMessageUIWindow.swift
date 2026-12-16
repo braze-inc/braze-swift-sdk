@@ -7,7 +7,8 @@ extension BrazeInAppMessageUI {
   ///
   /// The window capture and process touch events from:
   /// - The ``InAppMessageView`` or one of its subviews
-  /// - Any view when displaying an html in-app message
+  /// - Any view while a view controller is presented over the message
+  /// - Any view while a visible, non-empty html in-app message is displayed
   ///
   /// All other touch events are passed down to the next window by UIKit.
   open class Window: UIWindow, BrazeInAppMessageWindowType {
@@ -20,7 +21,8 @@ extension BrazeInAppMessageUI {
       let isWindowTouch =
         view is InAppMessageView
         || view.responders.lazy.contains { $0 is InAppMessageView }
-        || messageViewController?.message.html != nil
+        || messageViewController?.presentedViewController != nil
+        || displaysVisibleHtmlMessage
 
       return isWindowTouch ? view : nil
     }
@@ -28,6 +30,14 @@ extension BrazeInAppMessageUI {
     /// The message view controller being displayed.
     var messageViewController: ViewController? {
       rootViewController as? ViewController
+    }
+
+    var displaysVisibleHtmlMessage: Bool {
+      guard let messageViewController, messageViewController.message.html != nil else {
+        return false
+      }
+      let messageView = messageViewController.messageView
+      return messageView.window === self && !messageView.isHidden && !messageView.bounds.isEmpty
     }
 
   }
